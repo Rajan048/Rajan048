@@ -1,5 +1,5 @@
 # 👋 Hi, I’m Rajan Saini
-🎓 3rd Year B.Tech Student — NIET, Greater Noida  <br>💡 Interested in Problem Solving & Web Development  <br>🔥 Passionate about Becoming a Skilled Software Developer  
+🎓 4th Year B.Tech Student — NIET, Greater Noida  <br>💡 Interested in Problem Solving & Web Development  <br>🔥 Passionate about Becoming a Skilled Software Developer  
 
 
 ## 🌐 Socials:
